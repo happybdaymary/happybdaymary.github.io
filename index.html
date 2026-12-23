@@ -392,7 +392,7 @@ new IntersectionObserver(e=>{if(!e[0].isIntersecting&&!vid.paused)vid.pause()}).
 /* ---------- photo trail ---------- */
 const box=$('trailbox');
 if(matchMedia('(pointer:fine)').matches)$('insText').textContent='Move your mouse around to see the photo trail';
-const pics=['cover','garden','red','bed1','pink','arrive','together','brown','lodge','ride','roses','bed3','suit','laugh'].map(n=>{const i=new Image();i.src=`img/t/${n}.jpg`;return i.src});
+const pics=['cover','garden','red','bed1','pink','together','brown','lodge','ride','roses','bed3','suit','laugh'].map(n=>{const i=new Image();i.src=`img/t/${n}.jpg`;return i.src});
 let lx=-999,ly=-999,pi=0;
 box.addEventListener('pointermove',e=>{
   const r=box.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
@@ -407,7 +407,7 @@ box.addEventListener('pointermove',e=>{
 /* ---------- album ---------- */
 const pages=[
   ['garden','Golden hour.'],['bed1','Let the birthday begin.'],['red','That laugh.'],['pink','Pink suits you.'],
-  ['arrive','The arrival.'],['brown','Such a beautiful day.'],['ride','Road trip energy.'],['bed4','Speechless.']
+  ['brown','Such a beautiful day.'],['ride','Road trip energy.'],['bed4','Speechless.']
 ];
 const lv=$('leaves');
 lv.innerHTML=`<div class="lf" data-i="0"><div class="face front cover"><span class="rim"></span><div><h3>Moments</h3><span>Mary</span></div></div><div class="face back"><p>A few of my favourite moments of you.</p></div></div>`+
